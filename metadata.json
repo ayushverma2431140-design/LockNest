@@ -1,0 +1,8 @@
+{
+  "name": "Vaulty",
+  "description": "A Gen-Z digital locker app with fake calculator login, secret notes, and intruder capture.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
